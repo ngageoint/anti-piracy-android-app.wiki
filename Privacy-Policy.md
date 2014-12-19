@@ -3,12 +3,12 @@ NGA Mobile Application Privacy Policy for ASAM Mobile
 This App is exclusively licensed to and operated by the National Geospatial-Intelligence Agency (NGA).
 Our Privacy Policy informs you, the user, what personally identifiable information (PII) we collect
 when you use this App, how we use and share the PII we collect, and how we protect your privacy.
-Further information on NGA\'s privacy practices can be found at http://www.nga.mil, at the "Privacy and Security" tab.
+Further information on NGA's privacy practices can be found at http://www.nga.mil, at the "Privacy and Security" tab.
 
 If you have any questions about this Policy or our privacy practices, please contact us using the following
-information: publicaffairs@nga.mil. Effective Date: 20 August 2012
+information: publicaffairs@nga.mil. Effective Date: 19 December 2014
 
-Your Consent: Please review NGA\'s Privacy Policy before using this App. By using this App you are consenting
+Your Consent: Please review NGA's Privacy Policy before using this App. By using this App you are consenting
 to the collection, use, and disclosure of your PII as set forth in this Policy. If you do not agree to be
 bound by this Policy, you may not access or use this App.
 
